@@ -2,6 +2,12 @@
 
 A comprehensive movie recommendation system built using collaborative filtering and matrix factorization techniques.
 
+## Live demo
+Try the demo here:
+
+[Open the live demo → Movie Recommendation System Project by Aatiqa](https://movie-recommendation-by-nastenka.streamlit.app/)
+
+
 ## Features
 
 - **User-Based Collaborative Filtering**: Recommends movies based on user similarity
